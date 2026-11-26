@@ -297,7 +297,7 @@ img {
   font-weight: 700;
   font-size: 0.95rem;
 }
-.herramientas input[type="search"], 
+.herramientas input[type="search"],
 .herramientas select {
   font: inherit;
   padding: 0.5rem 0.8rem;
@@ -355,12 +355,13 @@ img {
 .fantasma__linea--corta {
   width: 55%;
 }
-.tarjeta--fantasma .tarjeta__foto, 
+.tarjeta--fantasma .tarjeta__foto,
 .fantasma__linea {
   animation: pulso 1.2s ease-in-out infinite;
 }
 @keyframes pulso {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 1;
   }
   50% {
@@ -368,7 +369,7 @@ img {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .tarjeta--fantasma .tarjeta__foto, 
+  .tarjeta--fantasma .tarjeta__foto,
   .fantasma__linea {
     animation: none;
   }
@@ -486,4 +487,20 @@ img {
 .btn-limpiar:focus-visible {
   outline: 3px solid var(--dorado);
   outline-offset: 2px;
+}
+
+/* ---------- Nosotros ---------- */
+.nosotros {
+  padding: 2rem;
+  margin: 2rem auto 3rem;
+  max-width: 850px;
+  text-align: center;
+  background: var(--crema-2);
+  border-radius: var(--radio);
+}
+
+.nosotros p {
+  color: var(--gris);
+  font-size: 1.05rem;
+  line-height: 1.8;
 }
